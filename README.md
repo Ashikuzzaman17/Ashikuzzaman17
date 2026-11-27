@@ -8,7 +8,7 @@ I'm a final-year Computer Science & Engineering student at **East West Universit
 📫 [LinkedIn](https://www.linkedin.com/in/ashikuzzaman-shishir-766447168) · ashikuzzamanshishir44@gmail.com
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A0E14?style=for-the-badge&logo=githubpages&logoColor=00E5A0)](https://ashikuzzaman17.github.io/)
-[![Hack Log](https://img.shields.io/badge/🛡️_Hack_Log-Cyber_Security_Roadmap-B4590F?style=for-the-badge)](https://ashikuzzaman17.github.io/hacklog/)
+[![Pothrekha](https://img.shields.io/badge/Pothrekha-Career_Roadmaps-4F46E5?style=for-the-badge)](https://poth-rekha.github.io/)
 
 ---
 
@@ -26,9 +26,9 @@ I'm a final-year Computer Science & Engineering student at **East West Universit
 **AI Teacher** *(in progress)*: upload a PDF or screenshot and it teaches the content aloud in Bangla or English, and answers questions grounded in the document.  
 **Jarvis**: a local voice assistant built with Python and Ollama, with a GUI and memory.
 
-#### 🛡️ Cyber Security Practice
+#### 🧭 Pothrekha
 
-**Hack Log**: my zero-to-professional cyber security roadmap in three stages: from internet basics and Linux through web security, pentesting, Active Directory, cloud and AI security to certifications and career. Log in to track your own progress. [Open Hack Log →](https://ashikuzzaman17.github.io/hacklog/)
+**[Pothrekha](https://poth-rekha.github.io/)** (পথরেখা) is a free platform I built that takes complete beginners to professional level in five tech careers: Cyber Security, AI/ML, Data Science, Web Development and Cloud/DevOps. A short quiz finds the right path, then a day-by-day roadmap explains every task in Bangla and links to free resources. Accounts work on any device. [Open Pothrekha →](https://poth-rekha.github.io/) · [Source](https://github.com/Poth-Rekha/poth-rekha.github.io)
 
 #### 🧰 Tools I use
 
