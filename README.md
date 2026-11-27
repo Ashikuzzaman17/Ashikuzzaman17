@@ -7,6 +7,9 @@ I'm a final-year Computer Science & Engineering student at **East West Universit
 🔍 Open to entry-level AI/ML and data science roles and internships, remote or in Singapore  
 📫 [LinkedIn](https://www.linkedin.com/in/ashikuzzaman-shishir-766447168) · ashikuzzamanshishir44@gmail.com
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A0E14?style=for-the-badge&logo=githubpages&logoColor=00E5A0)](https://ashikuzzaman17.github.io/)
+[![Hack Log](https://img.shields.io/badge/🛡️_Hack_Log-Cyber_Security_Roadmap-B4590F?style=for-the-badge)](https://ashikuzzaman17.github.io/hacklog/)
+
 ---
 
 #### 🔬 Research
@@ -25,9 +28,7 @@ I'm a final-year Computer Science & Engineering student at **East West Universit
 
 #### 🛡️ Cyber Security Practice
 
-**Hack Log**: my 53-day hands-on roadmap for web and software vulnerability hunting, from Linux and Burp Suite through PortSwigger labs, CTFs and binary exploitation to bug bounty. Log in to track your own progress.
-
-[![Open Hack Log](https://img.shields.io/badge/Open-Hack%20Log-B4590F?style=for-the-badge&logo=hackthebox&logoColor=white)](https://ashikuzzaman17.github.io/hacklog/)
+**Hack Log**: my 53-day hands-on roadmap for web and software vulnerability hunting, from Linux and Burp Suite through PortSwigger labs, CTFs and binary exploitation to bug bounty. Log in to track your own progress. [Open Hack Log →](https://ashikuzzaman17.github.io/hacklog/)
 
 #### 🧰 Tools I use
 
