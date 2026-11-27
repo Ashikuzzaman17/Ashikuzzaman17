@@ -28,7 +28,7 @@ I'm a final-year Computer Science & Engineering student at **East West Universit
 
 #### 🛡️ Cyber Security Practice
 
-**Hack Log**: my 53-day hands-on roadmap for web and software vulnerability hunting, from Linux and Burp Suite through PortSwigger labs, CTFs and binary exploitation to bug bounty. Log in to track your own progress. [Open Hack Log →](https://ashikuzzaman17.github.io/hacklog/)
+**Hack Log**: my 57-day zero-to-beginner roadmap for web and software security, from internet basics and Linux through PortSwigger labs, CTFs and binary exploitation to bug bounty. Log in to track your own progress. [Open Hack Log →](https://ashikuzzaman17.github.io/hacklog/)
 
 #### 🧰 Tools I use
 
