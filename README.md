@@ -23,6 +23,12 @@ I'm a final-year Computer Science & Engineering student at **East West Universit
 **AI Teacher** *(in progress)*: upload a PDF or screenshot and it teaches the content aloud in Bangla or English, and answers questions grounded in the document.  
 **Jarvis**: a local voice assistant built with Python and Ollama, with a GUI and memory.
 
+#### 🛡️ Cyber Security Practice
+
+**Hack Log**: my 53-day hands-on roadmap for web and software vulnerability hunting, from Linux and Burp Suite through PortSwigger labs, CTFs and binary exploitation to bug bounty. Log in to track your own progress.
+
+[![Open Hack Log](https://img.shields.io/badge/Open-Hack%20Log-B4590F?style=for-the-badge&logo=hackthebox&logoColor=white)](https://ashikuzzaman17.github.io/hacklog/)
+
 #### 🧰 Tools I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
